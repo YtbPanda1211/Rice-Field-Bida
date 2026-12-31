@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi-VN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice Field Bida — Quản lý quán bida</title>
+  <link rel="stylesheet" href="css/styles.css?v=20261231">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎱</text></svg>">
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-ball">8</div>
+        <div>
+          <div class="brand-name">RICE FIELD</div>
+          <div class="brand-sub">BIDA · QUẢN LÝ QUÁN</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#/floor" data-route="/floor" class="nav-item"><span class="nav-ico">🎱</span> Sân bida<span class="nav-badge" id="nav-open-count">0</span></a>
+        <a href="#/score" data-route="/score" class="nav-item"><span class="nav-ico">🏆</span> Chấm điểm</a>
+        <a href="#/reports" data-route="/reports" class="nav-item"><span class="nav-ico">📊</span> Báo cáo</a>
+        <a href="#/admin" data-route="/admin" class="nav-item"><span class="nav-ico">⚙️</span> Quản trị</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="role-card">
+          <div class="role-label">Đang hoạt động</div>
+          <select id="role-select" class="role-select"></select>
+          <div class="role-hint" id="role-hint"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <h1 id="view-title">Sân bida</h1>
+        <div class="topbar-right">
+          <button class="theme-btn" id="theme-btn" title="Chuyển giao diện">🎨</button>
+          <span class="offline-pill" id="offline-pill">🟢 Trực tuyến</span>
+        </div>
+      </header>
+      <section class="view" id="view"></section>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="assets/qrcode.min.js?v=20261231"></script>
+  <script src="js/db.js?v=20261231"></script>
+  <script src="js/utils.js?v=20261231"></script>
+  <script src="js/views/floor.js?v=20261231"></script>
+  <script src="js/views/score.js?v=20261231"></script>
+  <script src="js/views/reports.js?v=20261231"></script>
+  <script src="js/views/admin.js?v=20261231"></script>
+  <script src="js/app.js?v=20261231"></script>
+</body>
+</html>
